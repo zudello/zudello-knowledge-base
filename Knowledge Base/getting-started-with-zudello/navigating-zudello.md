@@ -103,6 +103,30 @@ To remove an advanced filter:
    or
 2. Click **Clear all** to remove all advanced filters
 
+### Show mine only (Me mode)
+
+Quickly filter the list to just the documents that involve you. This is useful when you want to focus on your own work without scrolling through everyone else's records.
+
+To turn on Me mode:
+
+1. Click the person icon at the top right of the list
+2. The icon changes from a group of people to a single person, and a small dot appears to show the filter is active
+
+To turn it off, click the icon again.
+
+**What "mine" means**
+
+On most tabs (Requisitions, Purchase Orders, Invoices, Expenses, and so on), Me mode shows documents where you are any of the following:
+
+- An assignee on the document
+- Currently being asked to approve the document
+- A past approver (you have already approved or rejected it)
+- The user linked to the Employee on the document (for expenses and claims)
+
+On the Approval Requests tab, Me mode narrows the list further to only show documents currently waiting for your approval.
+
+> Tip: Combine Me mode with the Status filter to quickly find, for example, your own draft requisitions, or invoices waiting on you to approve.
+
 ### Using the search bar
 
 Use the search bar to find specific records by number or reference number. The search always starts from the beginning of the field. For example, for invoice number ABC123, searching for "ABC" or "ABC123" will return the record. Searching for "123" won't return the record, and will instead return any records beginning with "123".
